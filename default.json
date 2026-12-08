@@ -23,7 +23,7 @@
   "packageRules": [
     {
       "description": "HashiCorpのパッケージ更新を停止する",
-      "//": "TODO: 消す",
+      // TODO: 消す
       "matchPackageNames": [
         "/(^|\\/)hashicorp\\//"
       ],
