@@ -20,6 +20,16 @@
   "labels": [
     "renovate"
   ],
+  "packageRules": [
+    {
+      "description": "HashiCorpのパッケージ更新を停止する",
+      "//": "TODO: 消す",
+      "matchPackageNames": [
+        "/(^|\\/)hashicorp\\//"
+      ],
+      "enabled": false
+    }
+  ],
   "configMigration": true,
   "dockerfile": {
     "managerFilePatterns": [
