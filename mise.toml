@@ -1,6 +1,6 @@
 [tools]
 node = "26"
-jactionlint = "2.7.0"
+jactionlint = "2.7.1"
 pinact = "5.0.2"
 "npm:renovate" = { version = "45.3.2", trust_policy_excludes = ["@yarnpkg/libzip@3.2.2"] }
 
